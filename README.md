@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/img/liberty-dev-mark-dark.svg" width="76" alt="LibertyDev" />
+  <img src="assets/img/ldsm-product-mark.svg" width="84" alt="LibertyDev Site Migrator" />
 </p>
 
 <h1 align="center">LibertyDev Site Migrator</h1>

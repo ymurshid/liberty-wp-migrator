@@ -3,7 +3,7 @@
  * Plugin Name:       LibertyDev Site Migrator
  * Plugin URI:        https://thelibertydev.com/open-source
  * Description:       Site migration, manual backup, and automated scheduled backup solution by LibertyDev. Unlimited-size streaming ZIP export/import with serialization-safe domain & path replacement.
- * Version:           1.4.0
+ * Version:           1.4.1
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            LibertyDev
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LDSM_VERSION', '1.4.0' );
+define( 'LDSM_VERSION', '1.4.1' );
 define( 'LDSM_PLUGIN_FILE', __FILE__ );
 define( 'LDSM_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
 define( 'LDSM_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
@@ -106,7 +106,7 @@ final class LibertyDev_Site_Migrator {
 		$lang    = LDSM_I18n::get_active_lang();
 		$strings = LDSM_I18n::get_strings( $lang );
 
-		$svg          = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="black" d="M7 8h10v38h16l-10 10h-8L7 48V8zm15 0h22l13 13v22L44 56H28l10-10h2l7-7V25l-7-7H22V8zm10 14.5l8.2 4.75L32 32l-8.2-4.75L32 22.5zm-8.2 4.75L32 32v9.5l-8.2-4.75v-9.5zm8.2 4.75l8.2-4.75v9.5L32 41.5V32z"/></svg>';
+		$svg          = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><path d="M14 29A18.5 18.5 0 0 1 47.5 19" stroke="black" stroke-width="5.5" stroke-linecap="round"/><path d="M42 11.5L52 19.5L41 24.5Z" fill="black"/><path d="M50 35A18.5 18.5 0 0 1 16.5 45" stroke="black" stroke-width="5.5" stroke-linecap="round"/><path d="M22 52.5L12 44.5L23 39.5Z" fill="black"/><ellipse cx="32" cy="25" rx="9" ry="3.4" fill="black"/><path d="M23 27.5V33C23 34.9 27 36.4 32 36.4C37 36.4 41 34.9 41 33V27.5C41 29.4 37 30.9 32 30.9C27 30.9 23 29.4 23 27.5ZM23 35.5V40.5C23 42.4 27 43.9 32 43.9C37 43.9 41 42.4 41 40.5V35.5C41 37.4 37 38.9 32 38.9C27 38.9 23 37.4 23 35.5Z" fill="black"/></svg>';
 		// phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_encode -- Required by WordPress add_menu_page() data:image/svg+xml;base64 menu icon specification.
 		$icon_data_uri = 'data:image/svg+xml;base64,' . base64_encode( $svg );
 

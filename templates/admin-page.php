@@ -12,15 +12,16 @@ $s           = LDSM_I18n::get_strings( $active_lang );
 $backups     = LDSM_Storage::list_backups();
 $sched_info  = LDSM_Scheduler::get_status_payload();
 $sched       = $sched_info['settings'];
-$max_post    = size_format( wp_max_upload_size() );
-$logo_url    = LDSM_PLUGIN_URL . 'assets/img/liberty-dev-lockup-dark.svg';
+$max_post         = size_format( wp_max_upload_size() );
+$product_mark_url = LDSM_PLUGIN_URL . 'assets/img/ldsm-product-mark.svg';
+$company_logo_url = LDSM_PLUGIN_URL . 'assets/img/liberty-dev-lockup-dark.svg';
 ?>
 <div id="ldsm-app" class="ldsm-wrap" dir="<?php echo esc_attr( $s['dir'] ); ?>" data-lang="<?php echo esc_attr( $s['lang_code'] ); ?>">
 
-	<!-- Executive LibertyDev Header -->
+	<!-- Executive Co-Branded Product + LibertyDev Corporate Header -->
 	<header class="ldsm-header">
 		<div class="ldsm-header-brand">
-			<img src="<?php echo esc_url( $logo_url ); ?>" alt="LibertyDev" class="ldsm-brand-lockup" />
+			<img src="<?php echo esc_url( $product_mark_url ); ?>" alt="LibertyDev Site Migrator" class="ldsm-product-mark" />
 			<div class="ldsm-brand-copy">
 				<div class="ldsm-title-row">
 					<h1 class="ldsm-title" data-i18n="plugin_title"><?php echo esc_html( $s['plugin_title'] ); ?></h1>
@@ -30,18 +31,24 @@ $logo_url    = LDSM_PLUGIN_URL . 'assets/img/liberty-dev-lockup-dark.svg';
 			</div>
 		</div>
 
-		<div class="ldsm-header-actions">
-			<div class="ldsm-env-pill" title="Active WordPress Environment">
-				<span><?php echo esc_html( wp_parse_url( home_url(), PHP_URL_HOST ) ?: home_url() ); ?></span>
-				<span class="ldsm-dot">•</span>
-				<span>WP <?php echo esc_html( get_bloginfo( 'version' ) ); ?></span>
-				<span class="ldsm-dot">•</span>
-				<span>PHP <?php echo esc_html( PHP_MAJOR_VERSION . '.' . PHP_MINOR_VERSION ); ?></span>
+		<div class="ldsm-header-right">
+			<div class="ldsm-company-badge" title="Engineered by LibertyDev">
+				<span class="ldsm-company-by">by</span>
+				<img src="<?php echo esc_url( $company_logo_url ); ?>" alt="LibertyDev" class="ldsm-company-lockup" />
 			</div>
-			<button type="button" id="ldsm-lang-toggle" class="ldsm-btn ldsm-btn-header-ghost">
-				<span class="dashicons dashicons-translation"></span>
-				<span id="ldsm-lang-toggle-text" data-i18n="switch_lang_label"><?php echo esc_html( $s['switch_lang_label'] ); ?></span>
-			</button>
+			<div class="ldsm-header-actions">
+				<div class="ldsm-env-pill" title="Active WordPress Environment">
+					<span><?php echo esc_html( wp_parse_url( home_url(), PHP_URL_HOST ) ?: home_url() ); ?></span>
+					<span class="ldsm-dot">•</span>
+					<span>WP <?php echo esc_html( get_bloginfo( 'version' ) ); ?></span>
+					<span class="ldsm-dot">•</span>
+					<span>PHP <?php echo esc_html( PHP_MAJOR_VERSION . '.' . PHP_MINOR_VERSION ); ?></span>
+				</div>
+				<button type="button" id="ldsm-lang-toggle" class="ldsm-btn ldsm-btn-header-ghost">
+					<span class="dashicons dashicons-translation"></span>
+					<span id="ldsm-lang-toggle-text" data-i18n="switch_lang_label"><?php echo esc_html( $s['switch_lang_label'] ); ?></span>
+				</button>
+			</div>
 		</div>
 	</header>
 

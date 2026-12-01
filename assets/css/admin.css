@@ -49,11 +49,19 @@
 
 .ldsm-header-brand {
 	display: flex;
-	align-items: flex-start;
-	gap: 20px;
+	align-items: center;
+	gap: 16px;
 	flex: 1;
 	min-width: 280px;
-	flex-wrap: wrap;
+}
+
+.ldsm-product-mark {
+	width: 52px;
+	height: 52px;
+	border-radius: 12px;
+	flex-shrink: 0;
+	display: block;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
 }
 
 .ldsm-brand-lockup {
@@ -66,6 +74,39 @@
 .ldsm-brand-copy {
 	flex: 1;
 	min-width: 240px;
+}
+
+.ldsm-header-right {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 10px;
+	flex-shrink: 0;
+}
+
+.ldsm-company-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	background: rgba(248, 250, 252, 0.06);
+	border: 1px solid rgba(148, 163, 184, 0.22);
+	border-radius: 999px;
+	padding: 4px 12px 4px 11px;
+	direction: ltr;
+}
+
+.ldsm-company-by {
+	font-size: 10.5px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #94A3B8;
+}
+
+.ldsm-company-lockup {
+	height: 22px;
+	width: auto;
+	display: block;
 }
 
 .ldsm-title-row {

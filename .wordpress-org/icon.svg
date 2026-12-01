@@ -1,16 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1524"/>
-      <stop offset="100%" stop-color="#10243C"/>
+    <linearGradient id="bgA" x1="16" y1="12" x2="240" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071527"/>
+      <stop offset="55%" stop-color="#0E2440"/>
+      <stop offset="100%" stop-color="#143254"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E07020" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#E07020" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="copperA" x1="40" y1="36" x2="220" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#D95D10"/>
+    </linearGradient>
+    <linearGradient id="iceA" x1="36" y1="216" x2="210" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
     </linearGradient>
   </defs>
-  <rect width="256" height="256" rx="36" fill="url(#bg)"/>
-  <g transform="translate(32, 32) scale(3)">
-    <path d="M7 8 L17 8 L17 46 L33 46 L23 56 L15 56 L7 48 Z" fill="#F8FAFC"/>
-    <path d="M22 8 L44 8 L57 21 L57 43 L44 56 L28 56 L38 46 L40 46 L47 39 L47 25 L40 18 L22 18 Z" fill="#E07020"/>
-    <path d="M32 22.5 L40.2 27.25 L32 32 L23.8 27.25 Z" fill="#E07020"/>
-    <path d="M23.8 27.25 L32 32 L32 41.5 L23.8 36.75 Z" fill="#F8FAFC"/>
-    <path d="M32 32 L40.2 27.25 L40.2 36.75 L32 41.5 Z" fill="#94A3B8"/>
-  </g>
+  <rect width="256" height="256" rx="48" fill="url(#bgA)"/>
+  <rect x="6" y="6" width="244" height="244" rx="42" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="128" cy="128" r="102" fill="url(#glowA)"/>
+  <path d="M56 116 A74 74 0 0 1 190 76" stroke="url(#copperA)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M168 48 L206 78 L164 96 Z" fill="url(#copperA)"/>
+  <path d="M200 140 A74 74 0 0 1 66 180" stroke="url(#iceA)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M88 208 L50 178 L92 160 Z" fill="url(#iceA)"/>
+  <ellipse cx="128" cy="100" rx="34" ry="12" fill="#38BDF8"/>
+  <path d="M94 100 V120 C94 126.6 109.2 132 128 132 C146.8 132 162 126.6 162 120 V100 C162 106.6 146.8 112 128 112 C109.2 112 94 106.6 94 100 Z" fill="#F8FAFC"/>
+  <path d="M94 124 V142 C94 148.6 109.2 154 128 154 C146.8 154 162 148.6 162 142 V124 C162 130.6 146.8 136 128 136 C109.2 136 94 130.6 94 124 Z" fill="#CBD5E1"/>
+  <path d="M94 146 V162 C94 168.6 109.2 174 128 174 C146.8 174 162 168.6 162 162 V146 C162 152.6 146.8 158 128 158 C109.2 158 94 152.6 94 146 Z" fill="url(#copperA)"/>
 </svg>

@@ -3,7 +3,7 @@ Contributors: yassermurshid
 Tags: migration, backup, clone, restore, transfer
 Requires at least: 6.2
 Tested up to: 7.1
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -73,6 +73,10 @@ On WordPress Multisite networks, all migration, backup, extraction, and restore 
 
 == Changelog ==
 
+= 1.4.1 =
+* Introduced the dedicated LibertyDev Site Migrator product emblem (`Orbital Migration Core`) for the WordPress admin sidebar icon, dashboard header, and WordPress.org Plugin Directory alongside LibertyDev corporate co-branding.
+* Added official WordPress.org Plugin Directory screenshots and refreshed co-branded store banners.
+
 = 1.4.0 =
 * Moved transient migration job state into non-autoloaded WordPress database options and replaced executable PHP work/archive files with strictly non-executable protected data files (`.zip`, `.meta.json`, `.dat`, `.sql`) inside the 128-bit randomized uploads vault shielded with `.htaccess`, `web.config`, and `index.html`.
 * Restricted all migration, backup, archive extraction, and `mu-plugins` restore operations on WordPress Multisite strictly to Network Super Admins (`is_super_admin()` and `manage_network_options`).
@@ -98,5 +102,5 @@ On WordPress Multisite networks, all migration, backup, extraction, and restore 
 
 == Upgrade Notice ==
 
-= 1.4.0 =
-Security & WordPress.org compliance release: database-stored job state with non-executable protected vault data files, Multisite Super Admin enforcement, and 100% `$wpdb->prepare()` SQL parameterization.
+= 1.4.1 =
+Refreshed dedicated LibertyDev Site Migrator product branding, sidebar icon, co-branded admin header, and WordPress.org store visuals.
